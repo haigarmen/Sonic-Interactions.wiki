@@ -11,7 +11,8 @@ This is a research project to explore new ways of creating musical instruments. 
 ### System Software
 * [Raspbian Stretch OS](https://www.raspberrypi.org/downloads/raspbian/)
 * Enable SPI (Raspberry Pi configuration -> Interfaces tab)
-* Install Python
+* install python library spidev
+`sudo pip install spidev`
 
 ### Python
 
