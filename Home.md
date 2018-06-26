@@ -9,7 +9,7 @@ This is a research project to explore new ways of creating musical instruments. 
 * [USB Audio IO](https://www.adafruit.com/product/1475)
 
 ### System Software
-* [Raspbian Stretch OS] (https://www.raspberrypi.org/downloads/raspbian/)
+* [Raspbian Stretch OS](https://www.raspberrypi.org/downloads/raspbian/)
 * Enable SPI
 * Install Python
 
