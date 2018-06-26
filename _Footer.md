@@ -1,1 +1,1 @@
-Sonic Interactions | [sonicinteraction.design](sonicinteraction.design) | [talk.sonicinteraction.design](talk.sonicinteraction.design)
+Sonic Interactions | [sonicinteraction.design](http://sonicinteraction.design) | [talk.sonicinteraction.design](http://talk.sonicinteraction.design)
