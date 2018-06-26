@@ -4,9 +4,18 @@ This is a research project to explore new ways of creating musical instruments. 
 ## How does the Audio Toolkit work?
 
 ### Hardware
+[Raspberry Pi](https://www.raspberrypi.org) - Linux Microprocessor
+[Lots of Pots (LOP) Board](https://moderndevice.com/product/lots-of-pots-lop-board-for-raspberry-pi/)
+[USB Audio IO](https://www.adafruit.com/product/1475)
 
 ### System Software
+[Raspbian Stretch OS] (https://www.raspberrypi.org/downloads/raspbian/)
+Enable SPI
+Install Python
 
 ### Python
 
 ### PureData
+Once you have the latest version of “Raspbian”. With the latest upgrade the ALSA utility should be installed. On the Raspberry Pi, type the following command in the console:
+
+`sudo apt-get install puredata`
