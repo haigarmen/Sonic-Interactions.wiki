@@ -20,3 +20,14 @@ This is a research project to explore new ways of creating musical instruments. 
 Once you have the latest version of “Raspbian”. With the latest upgrade the ALSA utility should be installed. On the Raspberry Pi, type the following command in the console:
 
 `sudo apt-get install puredata`
+
+#### Install PD Libraries and Externals
+
+* mapper.pd
+
+*unnecessary but useful libraries*
+
+* cyclone
+* deken-plugin
+* mrpeach
+* zexy
