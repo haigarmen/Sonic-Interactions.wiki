@@ -1,1 +1,1 @@
-Sonic Interactions | [sonicinteraction.design](http://sonicinteraction.design) | [talk.sonicinteraction.design](http://talk.sonicinteraction.design)
+Sonic Interactions | [sonicinteractions.org](http://sonicinteractions.org) | [talk.sonicinteractions.org](http://talk.sonicinteractions.org)
