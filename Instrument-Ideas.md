@@ -3,25 +3,23 @@
 * harp (make one out of a clothes hanger or a shoebox)
 * 
 
-Wind Instruments:
+## Wind Instruments:
 * Straw Panflute
 * Blow Bottle
 
-Percussion:
+## Percussion:
 * Tambourine
 * Handdrum
 * Marimba
-
 * Kalimba or Mbira
 
+## Traditional Instruments:
+* [Armenian Duduk](https://en.wikipedia.org/wiki/Duduk)
+* [Oud](https://en.wikipedia.org/wiki/Oud)
+* [Tar](https://en.wikipedia.org/wiki/Tar_(string_instrument))
 
-Traditional Instruments:
-[Armenian Duduk](https://en.wikipedia.org/wiki/Duduk)
-[Oud](https://en.wikipedia.org/wiki/Oud)
-[Tar](https://en.wikipedia.org/wiki/Tar_(string_instrument))
 
-
-Haig's whacky idea list:
+## Haig's whacky idea list:
 * simple jitterbot that amplifies/modifies your voice when you talk to it.
 * make a looper that you can walk with
 * ambient noise capture device - location, image and sound
