@@ -41,4 +41,4 @@ Once you have the latest version of “Raspbian”. With the latest upgrade the 
 * [Modulation](http://msp.ucsd.edu/techniques/v0.11/book-html/node75.html)
 * [Analogue Style Sequencer](http://msp.ucsd.edu/techniques/v0.11/book-html/node55.html)
 
-[Other Software to Consider](Other_Software_to_Consider)
+[Other Software to Consider](Other-Software-to-Consider)
