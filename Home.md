@@ -35,3 +35,12 @@ Once you have the latest version of “Raspbian”. With the latest upgrade the 
 Resources for Pd
 * [Modulation](http://msp.ucsd.edu/techniques/v0.11/book-html/node75.html)
 * [Analogue Style Sequencer](http://msp.ucsd.edu/techniques/v0.11/book-html/node55.html)
+
+### Other software to consider:
+#### Alternatives to Pd
+##### Csound
+The most widely-used patchable audio DSP environment is certainly Barry Vercoe's [Csound](https://csound.com), which differs from Pd in being text-based (without a Graphical User Interface). This is an advantage in some respects and a disadvantage in others. Csound is better adapted than Pd for batch processing and it handles polyphony much better than Pd does. On the other hand, Pd has a better developed real-time control structure than Csound.
+
+##### SuperCollider
+James McCartney's [SuperCollider](https://supercollider.github.io/) is more text-oriented than Pd, but like Pd is explicitly designed for real-time use. SuperCollider has powerful linguistic constructs which make it a more suitable tool than Csound for tasks like writing loops or maintaining complex data structures.
+
