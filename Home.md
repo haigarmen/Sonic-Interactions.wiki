@@ -24,10 +24,10 @@ Once you have the latest version of “Raspbian”. With the latest upgrade the 
 #### Install PD Libraries and Externals
 
 * mapper.pd
+* cyclone
 
 *unnecessary but useful libraries*
 
-* cyclone
 * deken-plugin
 * mrpeach
 * zexy
