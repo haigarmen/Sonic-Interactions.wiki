@@ -14,8 +14,6 @@ This is a research project to explore new ways of creating musical instruments. 
 * install python library spidev
 `sudo pip install spidev` (unnecessary if running Raspbian Stretch)
 
-### Python
-
 ### PureData
 Once you have the latest version of “Raspbian”. With the latest upgrade the ALSA utility should be installed. On the Raspberry Pi, type the following command in the console:
 
