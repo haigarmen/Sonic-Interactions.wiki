@@ -32,8 +32,13 @@ Once you have the latest version of “Raspbian”. With the latest upgrade the 
 * mrpeach
 * zexy
 
-Resources for Pd
+## Pd Learning Resources:
+* [Floss Manual](http://write.flossmanuals.net/pure-data/introduction2/)
+* [Cheetomoskeeto's YouTube Tutorials](https://www.youtube.com/playlist?list=PL12DC9A161D8DC5DC)
+* [Miller Puckette's Pd Book](http://msp.ucsd.edu/techniques/v0.11/book-html/node4.html)
+
+### important sections:
 * [Modulation](http://msp.ucsd.edu/techniques/v0.11/book-html/node75.html)
 * [Analogue Style Sequencer](http://msp.ucsd.edu/techniques/v0.11/book-html/node55.html)
 
-[Other Software to Consider](Other Software to Consider)
+[Other Software to Consider](Other_Software_to_Consider)
