@@ -31,3 +31,7 @@ Once you have the latest version of “Raspbian”. With the latest upgrade the 
 * deken-plugin
 * mrpeach
 * zexy
+
+Resources for Pd
+* [Modulation](http://msp.ucsd.edu/techniques/v0.11/book-html/node75.html)
+* [Analogue Style Sequencer](http://msp.ucsd.edu/techniques/v0.11/book-html/node55.html)
